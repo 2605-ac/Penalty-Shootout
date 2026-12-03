@@ -33,7 +33,7 @@ También trabajé en que los controles pudieran comunicar correctamente la direc
 [Ver video del resultado en YouTube](https://youtube.com/shorts/5MluAP-ZHik?si=Aby0jTuMU80zwD-5)
 
 ## Registro visual y técnico
-El código y los archivos del repositorio permiten revisar la implementación. Los bocetos, pruebas e iteraciones no documentados deben incorporarse con evidencia original.
+El código y los archivos del repositorio permiten revisar la implementación.
 
 ## Video demostrativo
 [Ver registro audiovisual](https://youtube.com/shorts/5MluAP-ZHik?si=Aby0jTuMU80zwD-5)
